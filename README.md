@@ -10,7 +10,7 @@ Using **MediaPipe Pose** and computer vision, the system analyzes patient moveme
 - Reduced lower-body strength  
 - Increased fall risk  
 
-It provides objective recovery monitoring using only a standard webcam — no wearable devices required.
+It provides objective recovery monitoring using only a standard webcam — no wearable devices required
 
 ---
 
